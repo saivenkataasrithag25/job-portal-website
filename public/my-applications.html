@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Applications | CareerConnect</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="/" class="logo">Career<span>Connect</span></a>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/jobs.html">Find Jobs</a>
+        <a href="/my-applications.html">My Applications</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+</header>
+
+<main class="dashboard-container">
+
+    <section class="dashboard-header">
+        <div>
+            <span class="eyebrow">YOUR JOB ACTIVITY</span>
+            <h1>My Applications</h1>
+            <p>Track the jobs you have applied for and check their status.</p>
+        </div>
+    </section>
+
+    <section class="dashboard-section">
+        <button id="exportApplicationsBtn" class="btn btn-outline">Export CSV</button>
+        <div id="applicationsList" class="applications-list">
+            <p>Loading your applications...</p>
+        </div>
+    </section>
+
+</main>
+
+<script src="/js/app.js"></script>
+<script src="/js/my-applications.js"></script>
+
+</body>
+</html>

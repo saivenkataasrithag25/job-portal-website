@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | CareerConnect</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="/" class="logo">Career<span>Connect</span></a>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+</header>
+
+<main class="dashboard-container">
+
+    <section class="dashboard-heading">
+        <span class="eyebrow">ADMINISTRATION</span>
+        <h1>Admin Dashboard</h1>
+        <p>Monitor users, employers, jobs and applications.</p>
+    </section>
+
+    <section id="statsGrid" class="stats-grid">
+
+        <div class="stat-card">
+            <span>Total Users</span>
+            <strong id="totalUsers">-</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>Job Seekers</span>
+            <strong id="totalSeekers">-</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>Employers</span>
+            <strong id="totalEmployers">-</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>Jobs</span>
+            <strong id="totalJobs">-</strong>
+        </div>
+
+        <div class="stat-card">
+            <span>Applications</span>
+            <strong id="totalApplications">-</strong>
+        </div>
+
+    </section>
+
+    <section class="dashboard-card full-card">
+
+        <h2>Registered Users</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Account Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="usersTableBody">
+                    <tr>
+                        <td colspan="5">Loading users...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+
+    <section class="dashboard-card full-card">
+        <h2>Job Moderation</h2>
+        <div id="adminJobsList">Loading jobs…</div>
+    </section>
+
+    <section class="dashboard-card full-card">
+        <h2>Reported Jobs</h2>
+        <div id="adminReportsList">Loading reports…</div>
+    </section>
+
+</main>
+
+<script src="/js/app.js"></script>
+<script src="/js/admin.js"></script>
+
+</body>
+</html>

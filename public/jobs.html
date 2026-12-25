@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Jobs | CareerConnect</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="/" class="logo">Career<span>Connect</span></a>
+
+    <nav id="navLinks">
+        <a href="/">Home</a>
+        <a href="/jobs.html" class="active">Find Jobs</a>
+        <a href="/my-applications.html" id="myApplicationsNav" style="display:none">My Applications</a>
+        <a href="/saved-jobs.html" id="savedJobsNav" style="display:none">Saved Jobs</a>
+        <a href="/notifications.html" id="notificationsNav" style="display:none">Notifications</a>
+        <a href="/login.html" id="loginNav">Login</a>
+        <a href="/register.html" id="registerNav" class="nav-button">Get Started</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+</header>
+
+<main class="page-container">
+    <section class="page-heading">
+        <span class="eyebrow">CAREER OPPORTUNITIES</span>
+        <h1>Find your next opportunity</h1>
+        <p>Search jobs and discover opportunities that match your skills.</p>
+    </section>
+
+    <section class="search-panel">
+        <form id="jobSearchForm" class="search-form">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Job title or company"
+            >
+
+            <input
+                type="text"
+                id="locationInput"
+                placeholder="Location"
+            >
+
+            <select id="typeFilter">
+                <option value="">All Job Types</option>
+                <option value="Full-time">Full-time</option>
+                <option value="Part-time">Part-time</option>
+                <option value="Internship">Internship</option>
+                <option value="Contract">Contract</option>
+                <option value="Remote">Remote</option>
+            </select>
+
+            <select id="categoryFilter">
+                <option value="">All Categories</option>
+                <option>Technology</option>
+                <option>Business</option>
+                <option>Design</option>
+                <option>Marketing</option>
+                <option>Finance</option>
+                <option>Healthcare</option>
+            </select>
+
+            <select id="experienceFilter">
+                <option value="">Any Experience</option>
+                <option>Entry-level</option>
+                <option>Mid-level</option>
+                <option>Senior</option>
+                <option>Fresher</option>
+            </select>
+
+            <select id="sortFilter">
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+                <option value="salary">Salary</option>
+            </select>
+
+            <button type="button" class="btn btn-outline" id="clearFiltersBtn">Clear</button>
+
+            <button type="submit" class="btn btn-primary">
+                Search Jobs
+            </button>
+        </form>
+    </section>
+
+    <section class="jobs-section">
+        <div class="results-heading">
+            <h2>Available Jobs</h2>
+            <span id="jobCount">Loading jobs...</span>
+        </div>
+
+        <div id="jobsGrid" class="jobs-grid">
+            <p class="loading-message">Loading opportunities...</p>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <a href="/" class="logo">Career<span>Connect</span></a>
+    <p>Connecting talent with opportunities.</p>
+    <p>© 2026 CareerConnect. All rights reserved.</p>
+</footer>
+
+<script src="/js/app.js"></script>
+<script src="/js/jobs.js"></script>
+
+<script>
+document.getElementById('clearFiltersBtn')?.addEventListener('click', () => {
+    document.getElementById('jobSearchForm').reset();
+    loadJobs();
+});
+</script>
+
+</body>
+</html>

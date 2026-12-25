@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications | CareerConnect</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="/" class="logo">Career<span>Connect</span></a>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/jobs.html">Find Jobs</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+</header>
+
+<main class="dashboard-container">
+
+    <section class="dashboard-heading">
+        <h1>Notifications</h1>
+        <p>Stay updated about applications and account activity.</p>
+
+        <button class="btn btn-outline" id="readAllBtn">
+            Mark all as read
+        </button>
+    </section>
+
+    <section class="dashboard-card full-card">
+        <div id="notificationsList">Loading notifications…</div>
+    </section>
+
+</main>
+
+<script src="/js/app.js"></script>
+<script src="/js/notifications.js"></script>
+
+</body>
+</html>
